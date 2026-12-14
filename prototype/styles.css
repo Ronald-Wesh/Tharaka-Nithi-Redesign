@@ -185,3 +185,64 @@ summary:hover { text-decoration: underline; text-underline-offset: 0.22em; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Original county destinations in the approved readable visual system. */
+.header-row { flex-wrap: wrap; gap: 1rem; }
+.primary-navigation { flex-basis: 100%; gap: 0.25rem 1rem; align-items: start; }
+.primary-navigation > a, .primary-navigation > .nav-group > summary { font-size: 1.125rem; min-height: 3rem; padding-block: 0.65rem; }
+.nav-group { position: relative; }
+.nav-list { margin: 0; padding: 0.75rem 1rem; list-style: none; }
+.primary-navigation > .nav-group > .nav-list { position: absolute; z-index: 20; width: min(24rem, 80vw); max-height: 65vh; overflow-y: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.primary-navigation > .nav-group:nth-last-child(-n+5) > .nav-list { right: 0; }
+.nav-list a { display: block; padding-block: 0.5rem; line-height: 1.5; }
+.nav-list .nav-list { border-left: 1px solid var(--border); }
+.nav-group[open] > summary { color: var(--primary); text-decoration: underline; }
+.quick-links, .service-shortcuts { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+.search-explanation { margin-top: 0.75rem; }
+.service-entry { margin-bottom: 2rem; }
+.service-entry p { color: var(--muted); }
+.official-listings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: 2rem; align-items: start; }
+.listing h2 { font-size: 1.5rem; }
+.document-links { list-style: none; margin: 1rem 0; padding: 0; }
+.document-links li { padding-block: 1.25rem; border-top: 1px solid var(--border); }
+.document-title { font-size: 1.125rem; font-weight: 600; overflow-wrap: anywhere; }
+.document-links .small { margin: 0.75rem 0 0; }
+.section-more { display: inline-flex; min-height: 3rem; align-items: center; font-weight: 600; }
+.resource-section, .governor-section, #news, #departments, .newsletter-section, #gallery { margin-bottom: 2rem; }
+.governor-section { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; }
+.governor-section .button { flex-shrink: 0; }
+.news-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-top: 1.5rem; }
+.news-item { min-width: 0; }
+.news-item img { display: block; width: 100%; height: 12rem; object-fit: cover; border-radius: var(--radius); margin-bottom: 1rem; }
+.news-item h3 { font-size: 1.25rem; }
+.magazine-row { border-top: 1px solid var(--border); padding-top: 1.5rem; margin-top: 2rem; }
+.magazine-row iframe { display: block; width: 100%; border: 1px solid var(--border); }
+.department-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; padding: 0; margin-top: 1.5rem; list-style: none; }
+.department-grid li { min-width: 0; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+.department-grid img { display: block; width: 100%; height: 9rem; object-fit: cover; border-radius: var(--radius); }
+.department-grid a { display: inline-block; padding-block: 0.75rem; font-weight: 600; }
+.newsletter-section .small { margin-top: 1rem; }
+.contact-links, .footer-grid ul, .gallery-links { list-style: none; padding: 0; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.contact-links a, .footer-grid a, .gallery-links a { display: inline-block; padding-block: 0.5rem; }
+.footer-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+.footer-grid h2, .footer-social h2 { font-size: 1.25rem; }
+.footer-grid ul { margin-top: 0; }
+.footer-disclosure { border-top: 1px solid var(--border); margin-top: 1rem; padding-block: 1rem; }
+.unavailable { color: var(--muted); display: block; padding-block: 0.5rem; }
+.unavailable small { display: block; font-size: 1rem; }
+.footer-social { margin-top: 1.5rem; }
+@media (max-width: 63.99rem) {
+  .primary-navigation { align-items: stretch; }
+  .primary-navigation > .nav-group > .nav-list { position: static; width: 100%; max-height: none; }
+  .primary-navigation > .nav-group > summary { padding-inline: 0.75rem; border-top: 1px solid var(--border); }
+  .official-listings { grid-template-columns: 1fr; }
+  .department-grid, .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .governor-section { flex-direction: column; align-items: start; }
+}
+@media (max-width: 39.99rem) {
+  .news-grid, .department-grid, .footer-grid { grid-template-columns: 1fr; }
+  .quick-links .button, .service-shortcuts .button { width: 100%; }
+  .primary-navigation > a, .primary-navigation > .nav-group > summary { font-size: 1.125rem; }
+  .section-heading { flex-wrap: wrap; }
+}

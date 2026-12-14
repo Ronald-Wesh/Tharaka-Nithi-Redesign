@@ -164,6 +164,8 @@ Panels have gently curved corners using the panel radius; controls and badges us
 
 ## Components
 
+Current homepage restoration, 14 December 2026: the existing palette and typography remain in use. Native navigation disclosures retain original submenus. Tender, notice and job columns show actual source titles and dates; news and department cards retain original images and destinations. Search and newsletter hand off to the official website. Earlier sample search states, notice disclosures and report guidance described below belong to the previous prototype and are not loaded by the current homepage.
+
 - Primary actions use evergreen with white text and darken on hover. Outline actions use white with an evergreen boundary and help-mint hover. Text actions stay underlined. Buttons have a minimum height of 3rem; disabled buttons use opacity 0.6 and a waiting cursor.
 - Search fields use a white fill, control boundary, 0.25rem radius and minimum height of 3.25rem. Placeholders use supporting text at full opacity. Labels remain visible.
 - Navigation is horizontal and wrapping on desktop, vertical below the navigation breakpoint. Links underline on hover. Without JavaScript, mobile navigation remains visible. With JavaScript, Menu exposes expansion and closes with Escape, restoring focus to the button.

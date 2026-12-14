@@ -1,0 +1,148 @@
+{
+  "source": "Supplied original homepage HTML; content also matched live homepage on 14 December 2026",
+  "search": {
+    "action": "https://kiambu.go.ke/",
+    "method": "get",
+    "query": "s"
+  },
+  "lists": {
+    "Tenders": [
+      {
+        "title": "FRAMEWORK CONTRACT FOR SUPPLY AND DELIVERY OF EGGS TO VARIOUS ECDE CENTERS IN KIAMBU COUNTY",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/12/EGGS-FRAMEWORK-CONTRACT-FINAL.pdf",
+        "date": "14/12/2026 10:00 am"
+      },
+      {
+        "title": "TENDER NOTICE",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/12/TENDER-NOTICE.pdf",
+        "date": ""
+      },
+      {
+        "title": "SUPPLY AND DELIVERY OF BRANDED APRONS AND DUST COATS FOR COOPERATIVE DEVELOPMENT",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/12/3rd-dec-SUPPLY-AND-DELIVERY-OF-BRANDED-APRONS-AND-DUST-COAT.pdf",
+        "date": "10/12/2026 12:00 pm"
+      },
+      {
+        "title": "TENDER NOTICE",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/12/ART-WORK-FOR-APRONS-AND-DUST-COATS-1.pdf",
+        "date": ""
+      }
+    ],
+    "Public Notices": [
+      {
+        "title": "THE KIAMBU COUNTY FINANCE ACT, 2023",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/11/THE-KIAMBU-COUNTY-FINANCE-ACT-2023-Final-2A-3-2.pdf",
+        "date": ""
+      },
+      {
+        "title": "Kiambu Appropriations Act, 2026",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/07/Kiambu-Appropriations-Act-2026.pdf",
+        "date": ""
+      },
+      {
+        "title": "THE KIAMBU COUNTY AMENDED HOUSING ACT 2024",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/03/THE-KIAMBU-COUNTY-AMENDED-HOUSING-ACT-2024.pdf",
+        "date": ""
+      }
+    ],
+    "Job Openings": [
+      {
+        "title": "CPSB MEMBER SHORTLIST 2026 SEPTEMBER",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/09/CPSB-2026-SHORTLISTED-APPLICANTS-FOR-MEMBER-POSITION-.pdf",
+        "date": ""
+      },
+      {
+        "title": "Interview Schedule for Chairperson – CPSB",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/09/CPSB-2026-SHORTLISTED-APPLICANTS-FOR-CHAIRPERSON-.pdf",
+        "date": ""
+      },
+      {
+        "title": "Vacancies: Registered Nurses",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/08/Registered-Nurse-Advert-Form-Merged-2-1.pdf",
+        "date": ""
+      },
+      {
+        "title": "Vacancies for the positions of County Attorney and Soliciter",
+        "href": "https://kiambu.go.ke/wp-content/uploads/2026/05/022DNC200520261.pdf",
+        "date": ""
+      }
+    ]
+  },
+  "originalDestinations": [
+    "http://midasafrica.co.ke",
+    "https://facebook.com/kiambucountygov",
+    "https://instagram.com",
+    "https://kiambu.go.ke/",
+    "https://kiambu.go.ke/about-cgk/",
+    "https://kiambu.go.ke/administrative-units/",
+    "https://kiambu.go.ke/bills-acts/",
+    "https://kiambu.go.ke/bylaws/",
+    "https://kiambu.go.ke/career-jobs/",
+    "https://kiambu.go.ke/cecm",
+    "https://kiambu.go.ke/cecm/",
+    "https://kiambu.go.ke/cgk-projects/",
+    "https://kiambu.go.ke/cgk-tenders/",
+    "https://kiambu.go.ke/climate-change/",
+    "https://kiambu.go.ke/contacts/",
+    "https://kiambu.go.ke/cpsb/",
+    "https://kiambu.go.ke/demographic-features/",
+    "https://kiambu.go.ke/departments/",
+    "https://kiambu.go.ke/departments/administration-public-service/",
+    "https://kiambu.go.ke/departments/agriculture-livestock-irrigation/",
+    "https://kiambu.go.ke/departments/education-gender-culture-social-services/",
+    "https://kiambu.go.ke/departments/finance-ict-economic-planning/",
+    "https://kiambu.go.ke/departments/health-services/",
+    "https://kiambu.go.ke/departments/land-housing-physical-planning-urban-development/",
+    "https://kiambu.go.ke/departments/roads-transport-public-works/",
+    "https://kiambu.go.ke/departments/trade-tourismindustries-enterprise-development/",
+    "https://kiambu.go.ke/departments/water-environment-natural-resources/",
+    "https://kiambu.go.ke/departments/youth-affairs-sports-communication/",
+    "https://kiambu.go.ke/deputy-governor",
+    "https://kiambu.go.ke/deputy-governor/",
+    "https://kiambu.go.ke/e-paper/",
+    "https://kiambu.go.ke/gallery/",
+    "https://kiambu.go.ke/governor",
+    "https://kiambu.go.ke/governor/",
+    "https://kiambu.go.ke/kdsp-ii/",
+    "https://kiambu.go.ke/kiambu-county",
+    "https://kiambu.go.ke/kiambu-county-empowers-municipal-boards-to-drive-sh1-6-billion-urban-transformation-agenda/",
+    "https://kiambu.go.ke/kiambu-county/",
+    "https://kiambu.go.ke/kihara-level-4-hospital-at-the-centre-of-the-story-of-baby-jane-doe-buried-alive-but-still-fighting/",
+    "https://kiambu.go.ke/media/",
+    "https://kiambu.go.ke/municipalities/",
+    "https://kiambu.go.ke/municipalities/juja-municipality/",
+    "https://kiambu.go.ke/municipalities/karuri-municipality/",
+    "https://kiambu.go.ke/municipalities/kiambu-municipality/",
+    "https://kiambu.go.ke/municipalities/kikuyu-municipality/",
+    "https://kiambu.go.ke/municipalities/limuru-municipality/",
+    "https://kiambu.go.ke/municipalities/ruiru-municipality/",
+    "https://kiambu.go.ke/municipalities/thika-municipality/",
+    "https://kiambu.go.ke/news-events/",
+    "https://kiambu.go.ke/office-of-county-secretary",
+    "https://kiambu.go.ke/office-of-county-secretary/",
+    "https://kiambu.go.ke/our-downloads/",
+    "https://kiambu.go.ke/pfm-documents/",
+    "https://kiambu.go.ke/resources/",
+    "https://kiambu.go.ke/the-executive/",
+    "https://kiambu.go.ke/thika-set-to-shine-as-kenyas-6th-city-a-milestone-for-industrial-and-urban-growth/",
+    "https://kiambu.go.ke/webmail",
+    "https://kiambu.go.ke/why-thika-deserves-to-be-kenyas-next-city/",
+    "https://kiambu.go.ke/work-with-us/",
+    "https://kiambu.go.ke/wp-content/uploads/2026/03/THE-KIAMBU-COUNTY-AMENDED-HOUSING-ACT-2024.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/05/022DNC200520261.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/07/Kiambu-Appropriations-Act-2026.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/08/Registered-Nurse-Advert-Form-Merged-2-1.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/09/CPSB-2026-SHORTLISTED-APPLICANTS-FOR-CHAIRPERSON-.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/09/CPSB-2026-SHORTLISTED-APPLICANTS-FOR-MEMBER-POSITION-.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/11/THE-KIAMBU-COUNTY-FINANCE-ACT-2023-Final-2A-3-2.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/12/3rd-dec-SUPPLY-AND-DELIVERY-OF-BRANDED-APRONS-AND-DUST-COAT.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/12/ART-WORK-FOR-APRONS-AND-DUST-COATS-1.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/12/EGGS-FRAMEWORK-CONTRACT-FINAL.pdf",
+    "https://kiambu.go.ke/wp-content/uploads/2026/12/TENDER-NOTICE.pdf",
+    "https://twitter.com/KiambuCountyGov",
+    "https://youtube.com",
+    "mailto:info@kiambu.go.ke",
+    "tel:0103 000 888",
+    "tel:0742 000 888"
+  ]
+}

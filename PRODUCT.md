@@ -16,7 +16,7 @@ The selected direction is a citizen-service redesign of the Kiambu County websit
 
 ## Product Purpose
 
-Demonstrate an improved interface for the individual COSC 435 CAT 1 assignment: make county information and services easier to find and read, and demonstrate one complete task journey.
+Demonstrate an improved homepage for the individual COSC 435 CAT 1 assignment: make county information and services easier to find and read while retaining original destinations and functionality.
 
 ## Operating Context
 
@@ -24,11 +24,11 @@ The original website is https://kiambu.go.ke/. The user supplied a homepage HTML
 
 ## Capabilities and Constraints
 
-- Confirmed scope: citizen-service redesign with one complete journey.
-- Current phase: prepare and review the demo-report design before writing its application code. The homepage is implemented; its final screenshot acceptance remains blocked by browser access controls, as recorded in docs/phase-two-verification.md.
-- Proposed demonstration journey: read concise guidance, enter issue type/location/description, review and edit, then receive an explicitly simulated confirmation. The concrete proposal is docs/phase-three-report-design.md; mockup approval remains pending.
+- Latest user-confirmed scope (14 December 2026): redesign only the homepage and preserve original links and functionality. The earlier reporting journey is outside this delivery.
+- Current implementation restores original navigation, tender/notice/job PDFs, news, departments, magazine and footer. Search submits to the official county search. Newsletter opens the official form because its CAPTCHA and submission handler belong to that website.
+- Browser access recovered on 14 December. Desktop and mobile screenshots and menu/reflow checks are now available; see docs/homepage-functionality-restoration.md.
 - Confirmed improvements: bigger text and stronger typography; mobile reflow; document metadata and HTML summaries; labelled forms and error recovery; clear feedback states; keyboard/screen-reader access and reduced motion; plain English with Kiswahili conditional on reviewed translations; measured performance improvements; verified information and ownership; privacy explanations and data minimization.
-- Use clearly labelled synthetic notices and documents in mockups. Never imply live county submission, official endorsement or real tracking.
+- Current homepage uses original titles and destinations rather than synthetic notices. Clearly identify coursework and content snapshot limits. Never imply official endorsement or copied county backend services.
 - No new external dependencies without asking the user.
 - Build and verify one page or feature before starting the next.
 
