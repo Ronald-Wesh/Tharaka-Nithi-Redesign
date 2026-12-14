@@ -1,0 +1,12 @@
+# Local authoring state and review captures
+.impeccable/*
+!.impeccable/design.json
+
+# Local environments and generated caches
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example

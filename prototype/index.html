@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A COSC 435 coursework prototype exploring clearer, more accessible access to Kiambu County information.">
+  <meta name="theme-color" content="#14543d">
+  <title>Kiambu County — Citizen services prototype</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <div class="prototype-notice"><div class="container">COSC 435 coursework prototype <span class="desktop-separator" aria-hidden="true">·</span> Not an official county website</div></div>
+  <header class="site-header" id="top">
+    <div class="container">
+      <a class="skip-link" href="#main-content">Skip to main content</a>
+      <div class="header-row">
+        <a class="identity" href="#top"><strong>KIAMBU COUNTY</strong><span>Citizen services</span></a>
+        <button class="menu-toggle button button-outline" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span>
+        </button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Primary navigation">
+          <a href="#services">Services</a>
+          <a href="#notices">Jobs &amp; tenders</a>
+          <a href="#documents">Documents</a>
+          <a href="https://kiambu.go.ke/kiambu-county/" target="_blank" rel="noopener noreferrer">About the county<span class="sr-only"> (official website, opens in a new tab)</span></a>
+          <a class="button button-outline" href="#help">Contact &amp; help</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="introduction" aria-labelledby="page-heading">
+      <div class="container">
+        <h1 id="page-heading">County services, easier to find.</h1>
+        <p class="intro-description">Find information, explore county services and get help with your next step.</p>
+        <form class="search-form" id="search-form" role="search" novalidate>
+          <label for="service-search">Search services and information</label>
+          <div class="search-controls">
+            <input id="service-search" name="q" type="search" placeholder="What are you looking for?" maxlength="200" aria-describedby="search-status" required>
+            <button class="button button-primary" type="submit">Search</button>
+          </div>
+          <p class="search-status small" id="search-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          <button class="text-button" id="retry-search" type="button" hidden>Try search again</button>
+          <noscript><p>Search needs JavaScript. You can still browse the services, notices and documents below.</p></noscript>
+        </form>
+        <div class="suggested-searches"><span>Suggested:</span><a href="#notices" data-query="tenders">Tenders</a><a href="#documents" data-query="public documents">Public documents</a></div>
+        <section class="search-results" id="search-results" aria-labelledby="results-heading" hidden>
+          <div class="section-heading"><h2 id="results-heading" tabindex="-1">Search results</h2><button class="text-button" id="clear-search" type="button">Clear search</button></div>
+          <p id="results-description"></p>
+          <ul class="results-list" id="results-list"></ul>
+        </section>
+      </div>
+    </section>
+
+    <div class="page-content container">
+      <section class="service-actions" id="services" aria-label="Get started with county services">
+        <div class="panel report-panel">
+          <h2>Report a service issue</h2>
+          <p>Tell us about a road, waste or other county service concern.</p>
+          <div class="report-action"><a class="button button-primary" href="#report-information">Start a demo report</a><p class="small">Practice only. Nothing is sent to the county.</p></div>
+          <details class="information-disclosure" id="report-information">
+            <summary>About the demo report</summary>
+            <div class="disclosure-content">
+              <p>This demonstration explores how to describe a county service issue clearly. Use fictional details only.</p>
+              <p>A useful report identifies the type of issue, a written location and a short description. Contact information should be optional unless it is needed to follow up.</p>
+              <p>This homepage provides guidance only. It does not collect or submit a report.</p>
+              <a href="https://kiambu.go.ke/contacts/" target="_blank" rel="noopener noreferrer">Find official contact information<span class="sr-only"> (opens in a new tab)</span></a>
+            </div>
+          </details>
+        </div>
+        <div class="panel supporting-services">
+          <h2>Other ways to get started</h2>
+          <details class="service-directory" id="service-directory">
+            <summary>Find a county service<span class="arrow" aria-hidden="true"></span></summary>
+            <div class="disclosure-content"><p class="small">These links open official county information in a new tab.</p><ul class="plain-links">
+              <li><a href="https://kiambu.go.ke/departments/health-services/" target="_blank" rel="noopener noreferrer">Health services<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://kiambu.go.ke/departments/education-gender-culture-social-services/" target="_blank" rel="noopener noreferrer">Education and social services<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://kiambu.go.ke/departments/water-environment-natural-resources/" target="_blank" rel="noopener noreferrer">Water and environment<span class="sr-only"> (opens in a new tab)</span></a></li>
+            </ul></div>
+          </details>
+          <a class="service-link" href="#notices">Jobs and tenders<span class="arrow" aria-hidden="true"></span></a>
+          <a class="service-link" href="#help">Contact and help<span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </section>
+
+      <section class="panel notices-section" id="notices" aria-labelledby="notices-heading">
+        <div class="section-heading"><h2 id="notices-heading">Jobs, tenders and public notices</h2><button class="text-button more-notices" id="more-notices" type="button" aria-expanded="false" aria-controls="additional-notices" hidden>View all notices</button></div>
+        <p class="section-description small">Sample content for demonstration.</p>
+        <div class="notice-list">
+          <article class="notice"><div class="notice-copy"><p class="notice-type small"><span class="badge">Tender</span><span>Sample notice</span></p><h3>Road maintenance supplier briefing</h3><p class="notice-date">Closes <time datetime="2026-12-18T10:00:00+03:00">18 December 2026, 10:00 EAT</time></p></div><details class="notice-details" id="notice-road"><summary>View details<span class="sr-only"> for Road maintenance supplier briefing</span></summary><div class="disclosure-content"><p>This fictional supplier briefing demonstrates how a tender listing can display a full title and deadline. It is not a procurement opportunity.</p><p class="small">Sample owner: Roads information desk. Published 9 December 2026.</p></div></details></article>
+          <article class="notice"><div class="notice-copy"><p class="notice-type small"><span class="badge">Job</span><span>Sample vacancy</span></p><h3>Community services assistant</h3><p class="notice-date">Closes <time datetime="2026-12-21T17:00:00+03:00">21 December 2026, 17:00 EAT</time></p></div><details class="notice-details" id="notice-job"><summary>View details<span class="sr-only"> for Community services assistant</span></summary><div class="disclosure-content"><p>This is a fictional vacancy used to demonstrate readable job information. There is no application or recruitment process in this prototype.</p><p class="small">Sample owner: Community services desk. Published 9 December 2026.</p></div></details></article>
+          <article class="notice"><div class="notice-copy"><p class="notice-type small"><span class="badge">Notice</span><span>Sample event</span></p><h3>Public participation meeting</h3><p class="notice-date"><time datetime="2026-12-16T10:00:00+03:00">16 December 2026, 10:00 EAT</time></p></div><details class="notice-details" id="notice-meeting"><summary>View details<span class="sr-only"> for Public participation meeting</span></summary><div class="disclosure-content"><p>This fictional event illustrates a public notice with a complete date and time. It is not an invitation to a real meeting.</p><p class="small">Sample owner: Public participation desk. Published 9 December 2026.</p></div></details></article>
+          <div id="additional-notices">
+            <article class="notice"><div class="notice-copy"><p class="notice-type small"><span class="badge">Notice</span><span>Sample update</span></p><h3>Resident information session</h3><p class="notice-date"><time datetime="2026-12-22T09:00:00+03:00">22 December 2026, 09:00 EAT</time></p></div><details class="notice-details"><summary>View details<span class="sr-only"> for Resident information session</span></summary><div class="disclosure-content"><p>A fictional information session for demonstrating the expanded notices list. Check the official website for real events.</p></div></details></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel document-section" id="documents" aria-labelledby="documents-heading">
+        <h2 id="documents-heading">Documents and downloads</h2>
+        <p class="section-description small">Sample data for demonstration, not an actual county publication.</p>
+        <div class="document-row">
+          <div class="document-copy"><h3>Resident service guide — sample</h3><p class="document-meta small">PDF · 2.8 KB · Published <time datetime="2026-12-09">9 December 2026</time> · Sample document</p><p>An example of how to find a service, understand requirements and get help.</p></div>
+          <div class="document-actions"><a class="button button-primary" href="#document-summary">Read HTML summary</a><a class="button button-outline" href="assets/sample-guide.pdf" download="kiambu-resident-service-guide-sample.pdf">Download sample PDF</a></div>
+        </div>
+        <details class="information-disclosure" id="document-summary"><summary>Resident service guide: HTML summary</summary><div class="disclosure-content">
+          <p><strong>This is a coursework sample.</strong> It explains the prototype, not official county procedures or fees.</p>
+          <ol><li><strong>Find information.</strong> Search for a service, notice or document, or use the navigation links.</li><li><strong>Check the details.</strong> Read dates, requirements and the source before acting. All opportunity listings here are fictional.</li><li><strong>Get help.</strong> Visit the official Kiambu County website for current contact details and live services.</li><li><strong>Protect your information.</strong> Use fictional details in demonstrations. This homepage has no account, tracking or report submission.</li></ol>
+          <p>This HTML summary is the primary reading version. The PDF is an illustrative download and has not been certified as a fully accessible PDF.</p>
+        </div></details>
+      </section>
+
+      <section class="help-section panel" id="help" aria-labelledby="help-heading">
+        <h2 id="help-heading">Need help finding something?</h2><p>Use the official county website for current contact details and live services.</p>
+        <a class="help-link" href="https://kiambu.go.ke/" target="_blank" rel="noopener noreferrer">Visit kiambu.go.ke<span class="sr-only"> (opens in a new tab)</span></a>
+        <p class="small">Reports in this prototype use fictional details only.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row"><div><p class="footer-title">Kiambu County interface redesign · COSC 435 CAT 1</p><p class="small">English content. Kiswahili translations require review before inclusion.</p></div><nav aria-label="Footer navigation"><a href="#accessibility">Accessibility</a><a href="#privacy">Privacy</a><a href="#about">About this prototype</a></nav></div>
+    <div class="container footer-information">
+      <details id="accessibility"><summary>Accessibility information</summary><div class="disclosure-content"><p>This prototype uses labelled controls, keyboard navigation, visible focus, expandable text summaries and browser zoom. Its target is WCAG 2.2 AA; it is not a certified compliant service.</p><p>Use Tab and Shift+Tab to navigate, Enter or Space to activate buttons and disclosures, and Escape to close the mobile menu. Browser text-size and zoom controls remain available. No animation is required to read or operate this page.</p></div></details>
+      <details id="privacy"><summary>Privacy information</summary><div class="disclosure-content"><p>This homepage has no accounts, analytics, cookies or saved report drafts. Search runs against a local sample catalog and does not send your search terms to the county or a third-party service.</p><p>The local web server serves the page and catalog. Links to the official county website open an external service with its own privacy practices. Use fictional information for any prototype demonstration.</p></div></details>
+      <details id="about"><summary>About this coursework prototype</summary><div class="disclosure-content"><p>An independent interface redesign for the individual COSC 435 CAT 1 assignment. It explores larger readable text, clearer service discovery and accessible interactions. It is not endorsed by Kiambu County.</p><p>Sample notices, document information and reporting guidance are educational examples. Official county information is available at <a href="https://kiambu.go.ke/" target="_blank" rel="noopener noreferrer">kiambu.go.ke<span class="sr-only"> (opens in a new tab)</span></a>.</p></div></details>
+    </div>
+  </footer>
+</body>
+</html>

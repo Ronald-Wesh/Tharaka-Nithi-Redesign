@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kiambu County — Citizen Services (Mobile Prototype)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-background": "#0b1f19",
+            "surface-variant": "#d0e8de",
+            "on-secondary": "#ffffff",
+            "surface-container-low": "#e1f9ef",
+            "background": "#e7fff5",
+            "surface-dim": "#c8dfd6",
+            "surface-tint": "#2d6951",
+            "error": "#ba1a1a",
+            "on-primary-container": "#89c7a9",
+            "secondary-container": "#ff838d",
+            "on-tertiary-container": "#e7b04b",
+            "surface": "#e7fff5",
+            "surface-container-high": "#d6ede4",
+            "on-secondary-fixed": "#40000d",
+            "secondary-fixed": "#ffdadb",
+            "on-surface": "#0b1f19",
+            "primary-container": "#14543d",
+            "tertiary-fixed-dim": "#f5bd57",
+            "primary": "#003c29",
+            "on-tertiary-fixed-variant": "#5f4100",
+            "inverse-surface": "#20342e",
+            "outline-variant": "#bfc9c2",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed": "#002115",
+            "inverse-primary": "#96d4b6",
+            "on-surface-variant": "#404944",
+            "error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#0f513a",
+            "outline": "#707973",
+            "surface-container": "#dcf3e9",
+            "surface-container-highest": "#d0e8de",
+            "primary-fixed-dim": "#96d4b6",
+            "tertiary": "#462f00",
+            "on-secondary-container": "#761a29",
+            "on-secondary-fixed-variant": "#832331",
+            "tertiary-container": "#634400",
+            "inverse-on-surface": "#dff6ec",
+            "on-tertiary-fixed": "#271900",
+            "surface-bright": "#e7fff5",
+            "secondary-fixed-dim": "#ffb2b6",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#b1f0d1",
+            "on-primary": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-error": "#ffffff",
+            "secondary": "#a23b47",
+            "tertiary-fixed": "#ffdeaa"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "label-lg": ["Public Sans"],
+            "body-sm": ["Public Sans"],
+            "headline-sm": ["Public Sans"],
+            "headline-lg-mobile": ["Public Sans"],
+            "label-md": ["Public Sans"],
+            "title-lg": ["Public Sans"],
+            "title-md": ["Public Sans"],
+            "headline-md": ["Public Sans"],
+            "body-md": ["Public Sans"],
+            "headline-lg": ["Public Sans"],
+            "label-sm": ["Public Sans"],
+            "body-lg": ["Public Sans"]
+          },
+          "fontSize": {
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md text-body-md antialiased overflow-x-hidden">
+<!-- 1. Top compact notice -->
+<div class="bg-surface-container-low border-b border-outline-variant px-space-md py-space-sm">
+<div class="max-w-[390px] mx-auto">
+<p class="font-body-sm text-body-sm text-on-surface text-[16px] leading-[24px]">
+        COSC 435 coursework prototype. Not an official county website.
+      </p>
+</div>
+</div>
+<!-- 2. Header -->
+<header class="bg-surface-container-lowest border-b border-outline-variant">
+<div class="max-w-[390px] mx-auto px-space-md pt-space-sm pb-space-md">
+<!-- Visible Skip to main content link -->
+<div class="mb-space-sm">
+<a class="inline-block font-label-md text-label-md text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2" href="#main-content">
+          Skip to main content
+        </a>
+</div>
+<!-- Identity & Menu button -->
+<div class="flex items-center justify-between gap-space-md">
+<div>
+<p class="font-title-md text-title-md text-primary tracking-tight leading-tight">KIAMBU COUNTY</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Citizen services</p>
+</div>
+<button aria-controls="mobile-menu" aria-expanded="false" class="inline-flex items-center gap-space-xs px-space-md py-space-sm min-h-[44px] bg-surface-container-lowest border border-outline text-primary font-label-lg text-label-lg rounded-lg hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold min-h-[48px]" id="menu-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">menu</span>
+<span>Menu</span>
+</button>
+</div>
+<!-- Collapsible Mobile Menu (Closed by default) -->
+<nav aria-label="Primary navigation" class="hidden mt-space-md pt-space-md border-t border-outline-variant" id="mobile-menu">
+<ul class="flex flex-col gap-space-xs">
+<li>
+<a class="block py-space-sm px-space-sm font-label-lg text-label-lg text-primary-container border-l-2 border-primary-container bg-surface-container-low text-[18px] font-semibold min-h-[48px]" href="#main-content">
+              Home
+            </a>
+</li>
+<li>
+<a class="block py-space-sm px-space-sm font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-[18px] font-semibold min-h-[48px]" href="#other-ways">
+              County services
+            </a>
+</li>
+<li>
+<a class="block py-space-sm px-space-sm font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-[18px] font-semibold min-h-[48px]" href="#notices">
+              Notices &amp; opportunities
+            </a>
+</li>
+<li>
+<a class="block py-space-sm px-space-sm font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-[18px] font-semibold min-h-[48px]" href="#help">
+              About Kiambu
+            </a>
+</li>
+<li>
+<a class="block py-space-sm px-space-sm font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-[18px] font-semibold min-h-[48px]" href="#help">
+              Contact county
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+</header>
+<main class="max-w-[390px] mx-auto px-space-md py-space-lg flex flex-col gap-space-xl" id="main-content">
+<!-- 3. Hero / Search section -->
+<section aria-labelledby="hero-heading">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-space-sm text-[34px] leading-[41px] font-bold" id="hero-heading">
+        County services, easier to find.
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg text-[18px] leading-[28px]">
+        Find information, explore county services and get help with your next step.
+      </p>
+<form action="#" class="flex flex-col gap-space-sm" method="get">
+<label class="font-label-lg text-label-lg text-on-surface text-[18px] font-semibold min-h-[48px]" for="service-search">
+          Search services and information
+        </label>
+<input class="w-full min-h-[44px] px-space-md py-space-sm bg-surface-container-lowest border border-outline rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary-container focus:outline-2 focus:outline-tertiary-fixed-dim focus:outline-offset-2 text-[18px] font-semibold min-h-[48px]" id="service-search" name="q" placeholder="What are you looking for?" type="search"/>
+<button class="w-full min-h-[44px] px-space-md py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg hover:bg-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold min-h-[48px]" type="submit">
+          Search
+        </button>
+</form>
+<div class="mt-space-md flex flex-wrap items-center gap-x-space-lg gap-y-space-sm">
+<a class="font-label-lg text-label-lg text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold inline-flex items-center min-h-[48px]" href="#notices">
+          Tenders
+        </a>
+<a class="font-label-lg text-label-lg text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold inline-flex items-center min-h-[48px]" href="#documents">
+          Public documents
+        </a>
+</div>
+</section>
+<!-- 4. Featured "Report a service issue" card/area -->
+<section aria-labelledby="report-heading" class="bg-surface-container-low border border-outline-variant rounded-xl p-space-lg">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm text-[26px] leading-[32px] font-bold" id="report-heading">
+        Report a service issue
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md text-[18px] leading-[28px]">
+        Tell us about a road, waste or other county service concern.
+      </p>
+<button class="w-full min-h-[44px] px-space-md py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg hover:bg-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 mb-space-sm text-[18px] font-semibold min-h-[48px]" type="button">
+        Start a demo report
+      </button>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[18px] leading-[28px]">
+        Practice only. Nothing is sent to the county.
+      </p>
+</section>
+<!-- 5. Supporting service links ("Other ways to get started") -->
+<section aria-labelledby="other-ways-heading" id="other-ways">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-md text-[26px] leading-[32px] font-bold" id="other-ways-heading">
+        Other ways to get started
+      </h2>
+<ul class="border-t border-outline-variant divide-y divide-outline-variant">
+<li>
+<a class="flex items-center justify-between py-space-md min-h-[44px] font-title-md text-title-md text-primary hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[20px] leading-[28px] font-semibold" href="#">
+<span>Find a county service</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between py-space-md min-h-[44px] font-title-md text-title-md text-primary hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[20px] leading-[28px] font-semibold" href="#notices">
+<span>Jobs and tenders</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</li>
+<li>
+<a class="flex items-center justify-between py-space-md min-h-[44px] font-title-md text-title-md text-primary hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[20px] leading-[28px] font-semibold" href="#help">
+<span>Contact and help</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</li>
+</ul>
+</section>
+<!-- 6. Section "Jobs, tenders and public notices" -->
+<section aria-labelledby="notices-heading" id="notices">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs text-[26px] leading-[32px] font-bold" id="notices-heading">
+        Jobs, tenders and public notices
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md text-[18px] leading-[28px]">
+        Sample content for demonstration.
+      </p>
+<div class="flex flex-col border-t border-outline-variant divide-y divide-outline-variant">
+<!-- Notice 1 -->
+<article class="py-space-md">
+<div class="flex flex-wrap items-center gap-space-sm mb-space-sm">
+<span class="inline-block px-space-sm py-space-xs bg-surface-container-low border border-outline-variant rounded-lg font-label-md text-label-md text-on-surface text-[16px] leading-[24px]">
+              Tender
+            </span>
+<span class="inline-block px-space-sm py-space-xs bg-surface-container-lowest border border-outline-variant rounded-lg font-label-md text-label-md text-on-surface-variant text-[16px] leading-[24px]">
+              Sample notice
+            </span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-space-xs text-[20px] leading-[28px] font-semibold">
+            Road maintenance supplier briefing
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md text-[18px] leading-[28px]">
+            Closes 18 December 2026, 10:00 EAT
+          </p>
+<a class="inline-block font-label-lg text-label-lg text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold inline-flex items-center min-h-[48px]" href="#">
+            View details
+          </a>
+</article>
+<!-- Notice 2 -->
+<article class="py-space-md">
+<div class="flex flex-wrap items-center gap-space-sm mb-space-sm">
+<span class="inline-block px-space-sm py-space-xs bg-surface-container-low border border-outline-variant rounded-lg font-label-md text-label-md text-on-surface text-[16px] leading-[24px]">
+              Job
+            </span>
+<span class="inline-block px-space-sm py-space-xs bg-surface-container-lowest border border-outline-variant rounded-lg font-label-md text-label-md text-on-surface-variant text-[16px] leading-[24px]">
+              Sample vacancy
+            </span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-space-xs text-[20px] leading-[28px] font-semibold">
+            Community services assistant
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md text-[18px] leading-[28px]">
+            Closes 21 December 2026, 17:00 EAT
+          </p>
+<a class="inline-block font-label-lg text-label-lg text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold inline-flex items-center min-h-[48px]" href="#">
+            View details
+          </a>
+</article>
+<!-- Notice 3 -->
+<article class="py-space-md">
+<div class="flex flex-wrap items-center gap-space-sm mb-space-sm">
+<span class="inline-block px-space-sm py-space-xs bg-surface-container-low border border-outline-variant rounded-lg font-label-md text-label-md text-on-surface text-[16px] leading-[24px]">
+              Notice
+            </span>
+<span class="inline-block px-space-sm py-space-xs bg-surface-container-lowest border border-outline-variant rounded-lg font-label-md text-label-md text-on-surface-variant text-[16px] leading-[24px]">
+              Sample event
+            </span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-space-xs text-[20px] leading-[28px] font-semibold">
+            Public participation meeting
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md text-[18px] leading-[28px]">
+            16 December 2026, 10:00 EAT
+          </p>
+<a class="inline-block font-label-lg text-label-lg text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold inline-flex items-center min-h-[48px]" href="#">
+            View details
+          </a>
+</article>
+</div>
+<div class="mt-space-md">
+<a class="inline-block font-label-lg text-label-lg text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold inline-flex items-center min-h-[48px]" href="#">
+          View all notices
+        </a>
+</div>
+</section>
+<!-- 7. Section "Documents and downloads" -->
+<section aria-labelledby="documents-heading" id="documents">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs text-[26px] leading-[32px] font-bold" id="documents-heading">
+        Documents and downloads
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md text-[18px] leading-[28px]">
+        Sample data for demonstration, not an actual county publication.
+      </p>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-space-sm text-[20px] leading-[28px] font-semibold">
+          Resident service guide — sample
+        </h3>
+<div class="flex flex-wrap gap-x-space-md gap-y-space-xs font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
+<span class="text-[16px] leading-[24px]">PDF · 240 KB</span>
+<span class="text-[16px] leading-[24px]">Published 9 December 2026</span>
+<span class="text-[16px] leading-[24px]">Sample document</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md text-[18px] leading-[28px]">
+          An example of how to find a service, understand requirements and get help.
+        </p>
+<div class="flex flex-col gap-space-sm">
+<a class="w-full min-h-[44px] inline-flex items-center justify-center px-space-md py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg hover:bg-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold min-h-[48px]" href="#">
+            Read HTML summary
+          </a>
+<a class="w-full min-h-[44px] inline-flex items-center justify-center px-space-md py-space-sm bg-surface-container-lowest border border-primary-container text-primary font-label-lg text-label-lg rounded-lg hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold min-h-[48px]" href="#">
+            Download sample PDF
+          </a>
+</div>
+</div>
+</section>
+<!-- 8. Section "Need help finding something?" -->
+<section aria-labelledby="help-heading" class="border-t border-outline-variant pt-space-lg" id="help">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm text-[26px] leading-[32px] font-bold" id="help-heading">
+        Need help finding something?
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-sm text-[18px] leading-[28px]">
+        Use the official county website for current contact details and live services.
+      </p>
+<p class="mb-space-sm text-[18px] leading-[28px]">
+<a class="font-label-lg text-label-lg text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[18px] font-semibold inline-flex items-center min-h-[48px]" href="https://kiambu.go.ke">
+          Visit kiambu.go.ke
+        </a>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[18px] leading-[28px]">
+        Reports in this prototype use fictional details only.
+      </p>
+</section>
+</main>
+<!-- 9. Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant mt-space-lg">
+<div class="max-w-[390px] mx-auto px-space-md py-space-lg flex flex-col gap-space-md">
+<p class="font-title-md text-title-md text-primary text-[16px] leading-[24px]">
+        Kiambu County interface redesign · COSC 435 CAT 1
+      </p>
+<nav aria-label="Footer navigation">
+<ul class="flex flex-wrap gap-x-space-lg gap-y-space-sm">
+<li>
+<a class="font-label-md text-label-md text-on-surface-variant underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[16px] leading-[24px]" href="#">
+              Accessibility
+            </a>
+</li>
+<li>
+<a class="font-label-md text-label-md text-on-surface-variant underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[16px] leading-[24px]" href="#">
+              Privacy
+            </a>
+</li>
+<li>
+<a class="font-label-md text-label-md text-on-surface-variant underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 text-[16px] leading-[24px]" href="#">
+              About this prototype
+            </a>
+</li>
+</ul>
+</nav>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[16px] leading-[24px]">
+        English content. Kiswahili translations require review before inclusion.
+      </p>
+</div>
+</footer>
+<script>
+    (function () {
+      const toggle = document.getElementById('menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      if (!toggle || !menu) return;
+
+      toggle.addEventListener('click', function () {
+        const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!isExpanded));
+        menu.classList.toggle('hidden');
+      });
+    })();
+  </script>
+</body></html>

@@ -1,0 +1,9 @@
+[
+  {"id":"report","title":"Report a service issue","category":"Service","description":"Read the demo guidance for road, waste and other county service concerns. Nothing is sent to the county.","tags":["roads","rubbish","refuse","waste","complaint","help"],"href":"#report-information"},
+  {"id":"directory","title":"Find a county service","category":"Service","description":"Find official county department information and live services.","tags":["services","health","water","education","department","permit"],"href":"#service-directory"},
+  {"id":"road","title":"Road maintenance supplier briefing","category":"Tender","description":"Sample notice. Closes 18 December 2026, 10:00 EAT.","tags":["tenders","roads","supplier","opportunities"],"href":"#notice-road"},
+  {"id":"job","title":"Community services assistant","category":"Job","description":"Sample vacancy. Closes 21 December 2026, 17:00 EAT.","tags":["jobs","careers","vacancy","employment","opportunities"],"href":"#notice-job"},
+  {"id":"meeting","title":"Public participation meeting","category":"Notice","description":"Sample event on 16 December 2026, 10:00 EAT.","tags":["notices","meeting","participation","events"],"href":"#notice-meeting"},
+  {"id":"guide","title":"Resident service guide — sample","category":"Document","description":"Read an HTML summary or download an illustrative PDF about finding a service and getting help.","tags":["documents","public documents","downloads","PDF","requirements"],"href":"#document-summary"},
+  {"id":"help","title":"Contact and help","category":"Help","description":"Visit the official Kiambu County website for current contact details and live services.","tags":["telephone","email","support","office","contact"],"href":"#help"}
+]

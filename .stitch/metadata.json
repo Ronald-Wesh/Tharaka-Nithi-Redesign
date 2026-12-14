@@ -1,0 +1,36 @@
+{
+  "projectId": "13707116166543723722",
+  "title": "COSC 435 CAT 1 - Kiambu Citizen Services Redesign",
+  "projectUrl": "https://stitch.withgoogle.com/projects/13707116166543723722",
+  "phase": "Phase one: homepage design review",
+  "approval": "Homepage approved for implementation on 9 December 2026; final implementation screenshot check pending",
+  "reportingDesignMetadata": ".stitch/report-metadata.json",
+  "designSystem": "assets/73f9d3f52bc64ce883001e21c9844c86",
+  "screens": [
+    {
+      "id": "80966120524245338f65b9c47f43b237",
+      "name": "projects/13707116166543723722/screens/80966120524245338f65b9c47f43b237",
+      "title": "Phase 1 — Citizen Services Homepage — Mobile — Readability refined",
+      "deviceType": "MOBILE",
+      "screenshotResource": "projects/13707116166543723722/files/fda83cdd9adb47c595959d6bd8b8a2e7",
+      "htmlResource": "projects/13707116166543723722/files/2cb8810b2ad74c9bbc3d9e0a392f521a",
+      "localScreenshot": ".stitch/designs/homepage-mobile-final.png",
+      "localDesignExport": ".stitch/designs/homepage-mobile-final.design.html"
+    },
+    {
+      "id": "00243959bfb741c7a38a17910285b92c",
+      "name": "projects/13707116166543723722/screens/00243959bfb741c7a38a17910285b92c",
+      "title": "Phase 1 — Citizen Services Homepage — Desktop — Readability refined",
+      "deviceType": "DESKTOP",
+      "screenshotResource": "projects/13707116166543723722/files/057efb938f644005a5bba2d4b82302b4",
+      "htmlResource": "projects/13707116166543723722/files/1239a3406013483aa4310189882fe6aa",
+      "localScreenshot": ".stitch/designs/homepage-desktop-final.png",
+      "localDesignExport": ".stitch/designs/homepage-desktop-final.design.html"
+    }
+  ],
+  "notes": [
+    "Screens and their HTML exports are design references, not the implemented prototype.",
+    "Generated exports contain tool-provided hosted styling and font references; these are not approved runtime dependencies for implementation.",
+    "Original design screens have been preserved in Stitch."
+  ]
+}

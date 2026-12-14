@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Phase 3 — Demo report — Mobile Review | Kiambu County</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed": "#40000d",
+            "on-surface": "#0b1f19",
+            "surface-dim": "#c8dfd6",
+            "surface-container-low": "#e1f9ef",
+            "outline-variant": "#bfc9c2",
+            "surface-container": "#dcf3e9",
+            "secondary-fixed-dim": "#ffb2b6",
+            "background": "#e7fff5",
+            "primary-container": "#14543d",
+            "surface-variant": "#d0e8de",
+            "primary-fixed": "#b1f0d1",
+            "on-surface-variant": "#404944",
+            "secondary-container": "#ff838d",
+            "secondary": "#a23b47",
+            "tertiary-container": "#634400",
+            "inverse-primary": "#96d4b6",
+            "outline": "#707973",
+            "primary": "#003c29",
+            "tertiary-fixed-dim": "#f5bd57",
+            "on-tertiary-fixed": "#271900",
+            "on-primary-container": "#89c7a9",
+            "secondary-fixed": "#ffdadb",
+            "error-container": "#ffdad6",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary": "#ffffff",
+            "surface-container-highest": "#d0e8de",
+            "on-tertiary-fixed-variant": "#5f4100",
+            "on-secondary-container": "#761a29",
+            "inverse-on-surface": "#dff6ec",
+            "primary-fixed-dim": "#96d4b6",
+            "on-background": "#0b1f19",
+            "surface-container-high": "#d6ede4",
+            "on-primary": "#ffffff",
+            "on-error-container": "#93000a",
+            "error": "#ba1a1a",
+            "on-secondary-fixed-variant": "#832331",
+            "on-tertiary-container": "#e7b04b",
+            "surface": "#e7fff5",
+            "on-error": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "inverse-surface": "#20342e",
+            "tertiary-fixed": "#ffdeaa",
+            "tertiary": "#462f00",
+            "on-primary-fixed": "#002115",
+            "surface-bright": "#e7fff5",
+            "on-primary-fixed-variant": "#0f513a",
+            "surface-tint": "#2d6951"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "margin": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "title-md": ["Public Sans"],
+            "headline-lg-mobile": ["Public Sans"],
+            "headline-md": ["Public Sans"],
+            "title-lg": ["Public Sans"],
+            "label-sm": ["Public Sans"],
+            "headline-sm": ["Public Sans"],
+            "headline-lg": ["Public Sans"],
+            "body-lg": ["Public Sans"],
+            "label-md": ["Public Sans"],
+            "label-lg": ["Public Sans"],
+            "body-md": ["Public Sans"],
+            "body-sm": ["Public Sans"]
+          },
+          "fontSize": {
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- 1. Top banner -->
+<div class="bg-primary text-on-primary px-space-md py-space-sm">
+<div class="max-w-[390px] mx-auto">
+<p class="font-body-md text-body-md">COSC 435 coursework prototype · Not an official county website</p>
+</div>
+</div>
+<!-- 2. Visible skip link -->
+<div class="bg-surface-container-lowest border-b border-outline-variant px-space-md py-space-sm">
+<div class="max-w-[390px] mx-auto">
+<a class="inline-flex items-center min-h-[48px] font-title-lg text-title-lg text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2" href="#main-content">
+        Skip to main content
+      </a>
+</div>
+</div>
+<!-- 3. Header -->
+<header class="bg-surface-container-lowest border-b border-outline-variant px-space-md py-space-md">
+<div class="max-w-[390px] mx-auto flex flex-col gap-space-sm">
+<div>
+<p class="font-headline-sm text-headline-sm text-primary tracking-tight">KIAMBU COUNTY</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Citizen services</p>
+</div>
+<div>
+<a class="inline-flex items-center min-h-[48px] font-title-lg text-title-lg text-primary-container underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2" href="#home">
+          Back to homepage
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-space-md py-space-lg" id="main-content">
+<div class="max-w-[390px] mx-auto flex flex-col gap-space-lg">
+<!-- 4. Breadcrumb -->
+<nav aria-label="Breadcrumb">
+<ol class="flex flex-wrap items-center gap-space-sm font-body-md text-body-md text-on-surface-variant">
+<li>
+<a class="text-primary underline underline-offset-4 hover:text-primary-container focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2" href="#home">Home</a>
+</li>
+<li aria-hidden="true">/</li>
+<li aria-current="page" class="text-on-surface font-title-md text-title-md">Demo report</li>
+</ol>
+</nav>
+<!-- 5. Main heading & 6. Intro paragraph -->
+<section class="flex flex-col gap-space-sm">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Check your demo report
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Check the details below. You can change anything before you finish.
+        </p>
+</section>
+<!-- 7. Progress list in a clean outlined box -->
+<nav aria-label="Report progress" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-space-md">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<span>1. Details (complete)</span>
+<span aria-hidden="true" class="mx-1">/</span>
+<span class="font-title-lg text-title-lg text-primary-container">2. Review (current)</span>
+<span aria-hidden="true" class="mx-1">/</span>
+<span>3. Demo confirmation</span>
+</p>
+</nav>
+<!-- 8. Definition-list summary inside ONE white summary surface -->
+<section aria-label="Report details summary" class="bg-surface-container-lowest border border-outline-variant rounded-lg">
+<dl class="divide-y divide-outline-variant">
+<!-- Item 1: Issue type -->
+<div class="p-space-lg flex flex-col gap-space-xs">
+<dt class="font-title-lg text-title-lg font-bold text-on-surface">
+              Issue type
+            </dt>
+<dd class="font-body-lg text-body-lg text-on-surface-variant">
+              Roads
+            </dd>
+<div class="pt-space-xs">
+<a class="inline-flex items-center min-h-[48px] font-title-lg text-title-lg text-primary-container underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2" href="#change-issue-type">
+                Change issue type
+              </a>
+</div>
+</div>
+<!-- Item 2: Location or landmark -->
+<div class="p-space-lg flex flex-col gap-space-xs">
+<dt class="font-title-lg text-title-lg font-bold text-on-surface">
+              Location or landmark
+            </dt>
+<dd class="font-body-lg text-body-lg text-on-surface-variant">
+              Example Market junction
+            </dd>
+<div class="pt-space-xs">
+<a class="inline-flex items-center min-h-[48px] font-title-lg text-title-lg text-primary-container underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2" href="#change-location">
+                Change location
+              </a>
+</div>
+</div>
+<!-- Item 3: Describe the issue -->
+<div class="p-space-lg flex flex-col gap-space-xs">
+<dt class="font-title-lg text-title-lg font-bold text-on-surface">
+              Describe the issue
+            </dt>
+<dd class="font-body-lg text-body-lg text-on-surface-variant">
+              A large pothole near Example Market junction makes the road difficult to use. This is fictional coursework data.
+            </dd>
+<div class="pt-space-xs">
+<a class="inline-flex items-center min-h-[48px] font-title-lg text-title-lg text-primary-container underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2" href="#change-description">
+                Change description
+              </a>
+</div>
+</div>
+</dl>
+</section>
+<!-- 9. Simulation notice & actions -->
+<section aria-label="Simulation notice and actions" class="flex flex-col gap-space-md pt-space-sm">
+<div class="border-l-4 border-primary-container bg-surface-container-lowest p-space-md flex flex-col gap-space-sm">
+<p class="font-title-lg text-title-lg text-on-surface">
+            This is a simulation. Nothing will be sent to the county.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Your entries stay here while you review and edit. Refreshing or leaving clears them.
+          </p>
+</div>
+<div class="flex flex-col gap-space-md pt-space-xs">
+<button class="w-full min-h-[48px] px-space-lg py-3 bg-primary-container text-on-primary font-title-lg text-title-lg rounded-lg hover:bg-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 transition-colors" type="button">
+            Finish demo
+          </button>
+<a class="w-full min-h-[48px] px-space-lg py-3 bg-surface-container-lowest border border-primary-container text-primary-container font-title-lg text-title-lg rounded-lg flex items-center justify-center hover:bg-surface-container-low focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2 transition-colors" href="#back-to-details">
+            Back to details
+          </a>
+</div>
+</section>
+</div>
+</main>
+<!-- 10. Coursework footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant px-space-md py-space-lg mt-space-xl">
+<div class="max-w-[390px] mx-auto flex flex-col gap-space-sm">
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Kiambu County interface redesign · COSC 435 CAT 1
+      </p>
+<div>
+<a class="inline-flex items-center min-h-[48px] font-title-md text-title-md text-primary-container underline underline-offset-4 hover:text-primary focus-visible:outline-2 focus-visible:outline-tertiary-fixed-dim focus-visible:outline-offset-2" href="#about-prototype">
+          About this prototype
+        </a>
+</div>
+</div>
+</footer>
+</body></html>
