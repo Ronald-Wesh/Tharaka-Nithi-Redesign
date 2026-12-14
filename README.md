@@ -7,7 +7,6 @@ An independent COSC 435 CAT 1 interface redesign. One responsive website serves 
 On Linux, open a terminal and run these commands exactly:
 
 ```bash
-cd /home/ronald/Documents/ChatGPT/SAIF
 python3 -m http.server 8000 --bind 127.0.0.1 --directory prototype
 ```
 
